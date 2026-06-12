@@ -23,7 +23,7 @@
 void WriteCustomerBinaryFile(Customer *a,char *pathSave){
     FILE *fptr;
 
-    char path[1000] = "../../BinaryFile/";
+    char path[1000] = "../../data/binary/";
 
 
     strcat(path,pathSave);
@@ -74,7 +74,7 @@ Customer *ReadCustomerBinaryFile(Movie *film,char *pathSave){
     printf("[INFO]: Lecture des fichiers\n");
     FILE *fptr;
 
-    char path[1000] = "../../BinaryFile/";
+    char path[1000] = "../../data/binary/";
 
 
     strcat(path,pathSave);
@@ -85,7 +85,7 @@ Customer *ReadCustomerBinaryFile(Movie *film,char *pathSave){
     fptr = fopen(path, "rb");
 
     if (fptr == NULL){
-        printf("[ERROR]: Fichier /BinaryFile/Client.bin n'existe pas\n");
+        printf("[ERROR]: Fichier /data/binary/Client.bin n'existe pas\n");
         return NULL;
     }
 
@@ -177,7 +177,7 @@ Customer *ReadCustomerBinaryFile(Movie *film,char *pathSave){
 void WriteMovieBinaryFile(Movie *Film,char *pathSave) {
     FILE *fptr;
 
-    char path[1000] = "../../BinaryFile/";
+    char path[1000] = "../../data/binary/";
 
     strcat(path,pathSave);
 

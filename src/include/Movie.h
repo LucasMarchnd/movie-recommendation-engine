@@ -10,7 +10,7 @@
 
 #define Number_Movie 17770
 
-#define MovieListPath "../../DataSet/movie_titles.txt"
+#define MovieListPath "../../data/dataset/movie_titles.txt"
 
 
 /**

@@ -214,9 +214,9 @@ void ParseCustomerInfo(Customer *client_info,char *c_info,int idFilm,Movie *TabO
 Customer *GetCustomerDataFromEachMovie(Movie *TabOfMovie,Customer **globalPtr,bool PathOverride){
     printf("[INFO]: Debut du parsage des clients\n");
     int NumberOfMovie = 0;
-    char ligne[200] = "../../DataSet/movie_titles.txt";
+    char ligne[200] = "../../data/dataset/movie_titles.txt";
     if (PathOverride==1){
-        strcpy(ligne,"../../DataSet/movie_titles.txt");
+        strcpy(ligne,"../../data/dataset/movie_titles.txt");
     }
     
     NumberOfMovie = GetNumberOfline(ligne);
@@ -240,9 +240,9 @@ Customer *GetCustomerDataFromEachMovie(Movie *TabOfMovie,Customer **globalPtr,bo
 
     //lecture des avis clients dans les 17K mv_XXXXXX.txt et remplissement des clients infos
 
-    strcpy(ligne,"../../DataSet/training_set/mv_%07d.txt");
+    strcpy(ligne,"../../data/dataset/training_set/mv_%07d.txt");
     if (PathOverride==1){
-        strcpy(ligne,"../../DataSet/training_set/mv_%07d.txt");
+        strcpy(ligne,"../../data/dataset/training_set/mv_%07d.txt");
     }
 
 

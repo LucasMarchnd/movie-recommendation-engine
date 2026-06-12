@@ -3,7 +3,7 @@
  *
  * \section intro_sec Système de Recommandation de Films
  *
- * Ce projet met en œuvre un système de recommandation de films en exploitant des statistiques issues d'un ensemble de données. Assurez-vous d'avoir le dossier "DataSet" dans le même répertoire que le code source.
+ * Ce projet met en œuvre un système de recommandation de films en exploitant des statistiques issues d'un ensemble de données. Assurez-vous d'avoir le dossier "data/dataset" à la racine du projet.
  *
  * L'algorithme propose deux outils principaux distincts :
  *
@@ -23,7 +23,7 @@
  * \section doc_sec Documentation
  *
  * - La documentation est une documentation générer par l'outil Doxygen.
- * - La documentation est accessible dans le dossier `Docs/html/index.html`.
+ * - La documentation est accessible dans le dossier `docs/api/html/index.html`.
  *
  * \section usage_sec Un mot sur les structures de données binaires et des statistiques
  * 

@@ -30,8 +30,12 @@ The project parses large rating files, builds compact binary representations, co
 │   ├── tests/              # Test entry point and fixtures
 │   ├── bin/                # Local build output directory
 │   └── objs/               # Local object output directory
-├── Documentation           # Doxygen configuration
-├── filmLike.txt            # Example liked-movies input
+├── config/Doxyfile         # Doxygen configuration
+├── data/binary/            # Local binary cache output
+├── output/statistics/      # Local statistics output
+├── examples/               # Example liked-movies input
+├── scripts/                # Utility scripts
+├── docs/                   # Documentation entry point / generated API docs
 └── Makefile
 ```
 
@@ -42,7 +46,7 @@ The dataset is not included in this public repository.
 Expected local layout:
 
 ```text
-DataSet/
+data/dataset/
 ├── movie_titles.txt
 └── training_set/
     └── mv_*.txt
@@ -77,7 +81,7 @@ Run commands from `src/bin` after building.
 Generate statistics:
 
 ```bash
-./prog -t -f "../../Statistique" -o "file" -c 2649299,2447529 -l 2004-12-31 -b -e 200
+./prog -t -f "../../output/statistics" -o "file" -c 2649299,2447529 -l 2004-12-31 -b -e 200
 ```
 
 Generate recommendations from liked movie IDs:
@@ -89,7 +93,7 @@ Generate recommendations from liked movie IDs:
 Generate recommendations from an input file:
 
 ```bash
-./prog -r ../../filmLike.txt -n 14
+./prog -r ../../examples/film_likes.txt -n 14
 ```
 
 ## Notes

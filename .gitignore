@@ -1,12 +1,12 @@
 # External datasets
-DataSet/
-DataSetTEST/
+data/dataset/
+data/test-dataset/
 
 # Generated data
-BinaryFile/*
-!BinaryFile/.gitkeep
-Statistique/*
-!Statistique/.gitkeep
+data/binary/*
+!data/binary/.gitkeep
+output/statistics/*
+!output/statistics/.gitkeep
 src/*.bin
 src/gmon.out
 src/out.txt
@@ -23,8 +23,7 @@ src/tests/*.o
 *.o
 
 # Generated documentation
-Docs/html/
-Docs/latex/
+docs/api/
 Latex/
 
 # Local files

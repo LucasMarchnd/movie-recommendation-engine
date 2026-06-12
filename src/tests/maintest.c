@@ -298,7 +298,7 @@ int test5(){
     printf("[TEST 5]: Comptons le nombre d'avis et de client\n");
     // on va compter  le nombre d'avis que nous avons pour voir si on a bien tout
 
-    Movie * film = GetMovieData("../../DataSet/movie_titles.txt");
+    Movie * film = GetMovieData("../../data/dataset/movie_titles.txt");
     if (film == NULL) {
         perror("Erreur lors de l'allocation du film");
         printf("Code erreur : %d\n", errno);
@@ -345,7 +345,7 @@ int test6(){
 
     // faire fonction pour les films 
 
-    char *titre = getNameOfMovieId(50, "../../DataSet/movie_titles.txt");
+    char *titre = getNameOfMovieId(50, "../../data/dataset/movie_titles.txt");
 
     if (strcmp("A Yank in the R.A.F.",titre)!=0){
         printf("[TEST 6]: Le titre ne correspond pas\n");
@@ -379,7 +379,7 @@ int main() {
     }
     if (test5()!= 0){
         printf("Echec du test 5\n");
-        printf("Erreur possible le dossier DataSet n'a pas été créé\n");
+        printf("Erreur possible le dossier data/dataset n'a pas été créé\n");
         printf("Lire ReadMe\n");
         return -1;
     }
