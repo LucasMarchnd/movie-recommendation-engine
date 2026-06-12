@@ -1,0 +1,32 @@
+# External datasets
+DataSet/
+DataSetTEST/
+
+# Generated data
+BinaryFile/*
+!BinaryFile/.gitkeep
+Statistique/*
+!Statistique/.gitkeep
+src/*.bin
+src/gmon.out
+src/out.txt
+
+# Build outputs
+src/objs/*
+!src/objs/.gitkeep
+src/bin/*
+!src/bin/.gitkeep
+src/prog
+src/test
+src/tests/test
+src/tests/*.o
+*.o
+
+# Generated documentation
+Docs/html/
+Docs/latex/
+Latex/
+
+# Local files
+perso.txt
+.DS_Store
